@@ -1,0 +1,226 @@
+:root {
+  --dark-green: #00471b; /* Subtle accent only */
+  --gold: #feac32;
+  --maga-red: #b22234;
+  --maga-white: #ffffff;
+  --maga-blue: #3c3b6e;
+  --weak: #ff4d4d; /* Red for weak password */
+  --medium: #ffa500; /* Orange for medium password */
+  --strong: #39ff14; /* Neon green for strong password */
+}
+
+body {
+  background-image: url(https://cdn.pixabay.com/photo/2016/11/29/09/16/architecture-1868667_1280.jpg);
+  font-family: "Orbitron", sans-serif;
+  padding: 20px;
+  color: var(--maga-blue);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  width: 100px;
+  margin: 10px 0;
+  position: relative;
+  animation: glitch 1s linear infinite;
+}
+
+@keyframes glitch {
+  2%,
+  64% {
+    transform: translate(2px, 0) skew(0deg);
+    filter: drop-shadow(1px 1px 0 var(--gold))
+      drop-shadow(-1px -1px 0 var(--maga-blue));
+  }
+  4%,
+  60% {
+    transform: translate(-2px, 0) skew(0deg);
+    filter: drop-shadow(1px 1px 0 var(--gold))
+      drop-shadow(-1px -1px 0 var(--maga-blue));
+  }
+  62% {
+    transform: translate(0, 0) skew(5deg);
+    filter: drop-shadow(2px 2px 0 var(--maga-red))
+      drop-shadow(-2px -2px 0 var(--maga-blue));
+  }
+}
+
+#login {
+  background: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border: 2px solid var(--gold);
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1,
+h2 {
+  font-size: 40px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: var(--maga-red);
+  text-align: center;
+  position: relative;
+  animation: glitch 1s linear infinite;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+.form-group {
+  margin: 1rem 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--maga-blue);
+}
+
+input {
+  padding: 0.5rem;
+  width: 100%;
+  border: 1px solid var(--maga-blue);
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+#captcha {
+  width: calc(100% - 40px);
+  display: inline-block;
+  vertical-align: middle;
+}
+
+#refresh-captcha {
+  background: var(--maga-blue);
+  color: var(--maga-white);
+  padding: 0.5rem;
+  border-radius: 5px;
+  margin-left: 5px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+#refresh-captcha:hover,
+#refresh-captcha:focus {
+  background: var(--maga-red);
+  box-shadow: 0 0 10px var(--gold);
+}
+
+button {
+  background: var(--maga-blue);
+  color: var(--maga-white);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover,
+button:focus {
+  background: var(--maga-red);
+  box-shadow: 0 0 10px var(--gold);
+}
+
+#password-strength {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  text-align: left;
+}
+
+#password-strength.weak {
+  color: var(--weak);
+}
+
+#password-strength.medium {
+  color: var(--medium);
+}
+
+#password-strength.strong {
+  color: var(--strong);
+}
+
+.security-note {
+  font-size: 0.9rem;
+  color: var(--maga-blue);
+  margin-top: 1rem;
+}
+
+#message {
+  color: var(--maga-blue);
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+footer {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+a {
+  color: var(--maga-red); /* Changed to MAGA red */
+  text-decoration: none;
+}
+
+a:visited {
+  color: var(--maga-red); /* Changed to MAGA red */
+}
+
+a:hover,
+a:focus {
+  color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  #login {
+    padding: 1.5rem;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  input,
+  button,
+  #refresh-captcha {
+    padding: 0.4rem;
+  }
+
+  .security-note,
+  #message,
+  #password-strength {
+    font-size: 0.8rem;
+  }
+}

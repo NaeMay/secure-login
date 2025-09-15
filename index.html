@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PatriotSecurity AI Secure Login Demo with mock encryption, password strength, and CAPTCHA.">
+  <title>Secure Login Demo - PatriotSecurity AI</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <section id="login">
+      <div class="logo-container">
+        <img src="../images/PatriotSecurity-AI-Logo.png" alt="PatriotSecurity AI Logo" class="logo">
+      </div>
+      <h1>PatriotSecurity AI Login</h1>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter username" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password" required>
+          <div id="password-strength" aria-live="polite"></div>
+        </div>
+        <div class="form-group">
+          <label for="captcha">CAPTCHA: Type the number <span id="captcha-text"></span></label>
+          <input type="text" id="captcha" placeholder="Enter CAPTCHA" required>
+          <button type="button" id="refresh-captcha" aria-label="Refresh CAPTCHA"><i class="fas fa-sync-alt"></i></button>
+        </div>
+        <button type="submit">Login</button>
+        <p id="message" aria-live="polite"></p>
+      </form>
+      <p class="security-note">🔒 Mock encryption applied for demo purposes. Built by Kenthesha Evans.</p>
+    </section>
+    <footer>
+      <h2>Connect with Kenthesha Evans</h2>
+      <div class="social-links">
+        <a href="https://github.com/NaeMay" target="_blank" aria-label="GitHub Profile">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://x.com/Naemay1990" target="_blank" aria-label="X Profile">
+          <i class="fab fa-x-twitter"></i> X
+        </a>
+        <a href="https://www.linkedin.com/in/NaeMay90" target="_blank" aria-label="LinkedIn Profile">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://www.freecodecamp.org/ReneeMay" target="_blank" aria-label="freeCodeCamp Profile">
+          <i class="fab fa-free-code-camp"></i> freeCodeCamp
+        </a>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
